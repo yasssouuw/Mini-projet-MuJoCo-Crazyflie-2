@@ -20,7 +20,6 @@ crazyflie_mujoco_mini_project/
 ├── requirements.txt
 ├── pyproject.toml
 ├── .gitignore
-├── LICENSE
 ├── src/
 │   ├── __init__.py
 │   ├── download_model.py
